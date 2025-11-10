@@ -1,8 +1,11 @@
 package com.example;
 
 public class Computation {
+
     public int add(int a, int b) { return a + b; }
+
     public int subtract(int a, int b) { return a - b; }
+
     public int multiply(int a, int b) { return a * b; }
 
     public int divide(int a, int b) {
@@ -10,7 +13,9 @@ public class Computation {
         return a / b;
     }
 
-    public boolean isEven(int n) { return (n & 1) == 0; }
+    public boolean isEven(int n) { return (n % 2) == 0; }
+
     public int max(int a, int b) { return a >= b ? a : b; }
+
     public int abs(int x) { return x >= 0 ? x : -x; }
 }
